@@ -1,0 +1,19 @@
+# GraceStore
+
+A premium fashion e-commerce store built with PHP, HTML, and Tailwind CSS.
+
+## Features
+- User registration & login
+- Product browsing with categories & search
+- Shopping cart & checkout
+- Admin dashboard (manage users, products, orders)
+- Responsive design with Tailwind CSS
+
+## Setup
+1. Import `setup.sql` into MySQL via phpMyAdmin
+2. Configure `config/database.php` if needed
+3. Visit `http://localhost/GraceStore/`
+
+## Admin Credentials
+- Email: `admin@gracestore.com`
+- Password: `admin123`

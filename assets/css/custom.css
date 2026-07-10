@@ -1,0 +1,72 @@
+/* GraceStore Custom Styles */
+
+@layer base {
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+    .font-display {
+        font-family: 'Playfair Display', serif;
+    }
+    .font-body {
+        font-family: 'Inter', sans-serif;
+    }
+}
+
+/* Product Card Hover Effect */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+}
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+.product-image {
+    transition: transform 0.5s ease;
+}
+
+/* Hero Section */
+.hero-gradient {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Sale Badge Animation */
+@keyframes pulse-badge {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+.sale-badge {
+    animation: pulse-badge 2s infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #c4b5fd;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #a78bfa;
+}
+
+/* Admin Sidebar */
+.admin-nav-link {
+    transition: all 0.2s ease;
+}
+.admin-nav-link:hover, .admin-nav-link.active {
+    background: rgba(236, 72, 153, 0.1);
+    color: #ec4899;
+    border-left-color: #ec4899;
+}
